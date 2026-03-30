@@ -1,0 +1,63 @@
+/* Ерөнхий тохиргоо */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Картны загвар */
+.profile-card {
+    background: white;
+    width: 500px;
+    padding: 200px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Зургийн хэсэг */
+.image-box img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #f1f1f1;
+    object-fit: cover;
+}
+
+/* Текст болон товчлуур */
+h2 {
+    color: #333;
+    margin: 15px 0 10px;
+}
+
+p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #5a368a;
+}
